@@ -1,0 +1,3 @@
+window_length,target,val_rmse,use_cap
+40,capped_125,11.455124125631203,True
+40,uncapped,22.1801753936066,False

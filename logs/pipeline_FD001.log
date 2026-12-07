@@ -1,0 +1,6 @@
+[oracle         ] ok  min_makespan=28.0  min_cost=4200.0
+[ridge          ] ok  min_makespan=27.0  min_cost=3950.0
+[random_forest  ] ok  min_makespan=28.0  min_cost=4200.0
+[lstm           ] ok  min_makespan=27.0  min_cost=3950.0
+[cnn_bilstm_att ] ok  min_makespan=27.0  min_cost=3962.4
+Saved to /home/claude/rul_pm_project/results/FD001/scheduling

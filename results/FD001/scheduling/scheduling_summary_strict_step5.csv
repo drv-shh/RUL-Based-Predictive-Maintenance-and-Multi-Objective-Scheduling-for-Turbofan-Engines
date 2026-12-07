@@ -1,0 +1,6 @@
+source,n_engines,n_resources,n_engines_deadline_shorter_than_duration,infeasible_engines,status,min_makespan,min_makespan_status,min_cost,min_cost_status,max_mip_gap,minmakespan_n_after_true_failure,minmakespan_n_after_true_deadline,mincost_n_after_true_failure,mincost_n_after_true_deadline,front_status,front_points,front_solve_seconds,front_all_proven_optimal
+oracle,20,3,0,,ok,28.00000000000002,optimal,4200.000001,optimal,0.0,0.0,0.0,0.0,0.0,ok_but_some_solves_hit_time_limit,6.0,346.73,False
+ridge,20,3,1,76,infeasible: deadline shorter than maintenance duration,,,,,,,,,,,,,
+random_forest,20,3,0,,ok,28.00000000000003,optimal,4200.000001,optimal,0.0,1.0,2.0,9.0,12.0,,,,
+lstm,20,3,1,76,infeasible: deadline shorter than maintenance duration,,,,,,,,,,,,,
+cnn_bilstm_att,20,3,1,76,infeasible: deadline shorter than maintenance duration,,,,,,,,,,,,,
